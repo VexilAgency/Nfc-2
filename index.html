@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="fr" dir="ltr" class="h-full">
+<html lang="ar" dir="rtl" class="h-full">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Prestige Auto Spa | Lavage & Detailing Luxe - Tétouan</title>
+  <title>إلكترو النور | Electro El Nour - تطوان</title>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -12,29 +12,21 @@
       theme: {
         extend: {
           colors: {
-            sapphire: {
+            royal: {
               50: '#EFF6FF',
               100: '#DBEAFE',
               200: '#BFDBFE',
               300: '#93C5FD',
-              400: '#38BDF8',
-              500: '#0284C7',
-              600: '#0369A1',
-              700: '#075985',
-              800: '#0C4A6E',
-              900: '#082F49',
-            },
-            obsidian: {
-              700: '#161E2E',
-              800: '#0E1420',
-              900: '#080C14',
-              950: '#04060A',
+              400: '#3B82F6',
+              500: '#1D4ED8',
+              600: '#1E40AF',
+              700: '#1E3A8A',
+              800: '#172554',
             },
           },
           fontFamily: {
-            serif: ['Cormorant Garamond', 'Georgia', 'serif'],
-            sans: ['Plus Jakarta Sans', 'Cairo', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
-            arabic: ['Cairo', 'sans-serif'],
+            sans: ['Cairo', 'Plus Jakarta Sans', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            latin: ['Plus Jakarta Sans', 'sans-serif'],
           },
         }
       }
@@ -44,7 +36,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -54,27 +46,26 @@
 
   <style>
     html, body {
-      background-color: #04060A;
-      background-image: radial-gradient(circle at 50% 0%, rgba(2, 132, 199, 0.24) 0%, rgba(8, 12, 20, 0.96) 55%, rgba(4, 6, 10, 1) 100%);
-      color: #FFFFFF;
-      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+      background-color: #F0F6FF;
+      background-image: radial-gradient(circle at 50% 0%, rgba(29, 78, 216, 0.14) 0%, rgba(240, 246, 255, 0.96) 55%, #FFFFFF 100%);
+      color: #0F172A;
+      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
       -webkit-tap-highlight-color: transparent;
       overflow-x: hidden;
       width: 100%;
     }
-    .font-classic { font-family: 'Cormorant Garamond', Georgia, serif; }
-    .luxe-dark-card {
-      background: linear-gradient(165deg, rgba(16, 24, 39, 0.94) 0%, rgba(8, 12, 20, 0.98) 100%);
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.8), 0 0 20px -4px rgba(2, 132, 199, 0.14), inset 0 1px 0 0 rgba(147, 197, 253, 0.08);
+    .blue-white-card {
+      background: linear-gradient(165deg, #FFFFFF 0%, #F8FAFC 100%);
+      border: 1px solid rgba(29, 78, 216, 0.18);
+      box-shadow: 0 12px 30px -8px rgba(30, 58, 138, 0.12), 0 2px 6px -1px rgba(29, 78, 216, 0.05);
     }
-    .blue-text-gradient {
-      background: linear-gradient(135deg, #FFFFFF 0%, #BAE6FD 45%, #38BDF8 100%);
+    .royal-text-gradient {
+      background: linear-gradient(135deg, #1E3A8A 0%, #1D4ED8 55%, #2563EB 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    .blue-luxe-btn {
-      background: linear-gradient(135deg, #0284C7 0%, #0369A1 50%, #0C4A6E 100%);
+    .royal-btn {
+      background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 50%, #1E3A8A 100%);
     }
     .touch-btn {
       min-height: 48px;
@@ -82,25 +73,25 @@
     }
     .touch-btn:active { transform: scale(0.98); }
     ::-webkit-scrollbar { width: 4px; }
-    ::-webkit-scrollbar-track { background: #04060A; }
-    ::-webkit-scrollbar-thumb { background: #0284C7; border-radius: 4px; }
+    ::-webkit-scrollbar-track { background: #EFF6FF; }
+    ::-webkit-scrollbar-thumb { background: #1D4ED8; border-radius: 4px; }
   </style>
 </head>
 
-<body class="min-h-full flex flex-col justify-between items-center px-4 py-5 max-w-md mx-auto relative antialiased selection:bg-sapphire-500 selection:text-white">
+<body class="min-h-full flex flex-col justify-between items-center px-4 py-5 max-w-md mx-auto relative antialiased selection:bg-royal-500 selection:text-white">
 
   <!-- TOP ADMIN BAR -->
-  <header id="adminToolbar" class="hidden fixed top-0 left-0 right-0 z-50 bg-obsidian-900/95 backdrop-blur-md border-b border-sapphire-400/35 px-4 py-2.5 shadow-lg">
+  <header id="adminToolbar" class="hidden fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-royal-500/25 px-4 py-2.5 shadow-md">
     <div class="max-w-md mx-auto flex items-center justify-between">
-      <div class="flex items-center gap-2 text-sapphire-300 font-semibold text-xs">
-        <span class="w-2 h-2 rounded-full bg-sapphire-400 animate-ping"></span>
-        <span>Mode Édition</span>
+      <div class="flex items-center gap-2 text-royal-600 font-bold text-xs">
+        <span class="w-2 h-2 rounded-full bg-royal-500 animate-ping"></span>
+        <span>وضع التعديل</span>
       </div>
       <div class="flex items-center gap-2">
-        <button type="button" onclick="openEditorModal()" class="blue-luxe-btn active:opacity-90 text-white border border-sapphire-400/40 text-xs px-3 py-1.5 rounded-xl font-bold shadow-sm flex items-center gap-1.5">
-          <i class="fa-solid fa-sliders"></i><span>Panneau</span>
+        <button type="button" onclick="openEditorModal()" class="royal-btn active:opacity-90 text-white text-xs px-3 py-1.5 rounded-xl font-bold shadow-sm flex items-center gap-1.5">
+          <i class="fa-solid fa-sliders"></i><span>تعديل</span>
         </button>
-        <button type="button" onclick="exitEditMode()" class="bg-obsidian-800 border border-sapphire-400/30 active:bg-obsidian-700 text-white text-xs px-2.5 py-1.5 rounded-xl">
+        <button type="button" onclick="exitEditMode()" class="bg-royal-50 border border-royal-200 active:bg-royal-100 text-royal-700 text-xs px-2.5 py-1.5 rounded-xl">
           <i class="fa-solid fa-xmark"></i>
         </button>
       </div>
@@ -111,87 +102,120 @@
   <main class="w-full flex-1 flex flex-col gap-4 my-auto pt-2 pb-6">
 
     <!-- Header Actions -->
-    <div class="flex items-center justify-end gap-2">
-      <button type="button" onclick="openQRModal()" class="touch-btn w-11 h-11 rounded-full luxe-dark-card flex items-center justify-center text-sapphire-300 active:text-white hover:border-sapphire-400">
-        <i class="fa-solid fa-qrcode text-base"></i>
-      </button>
-      <button type="button" onclick="shareProfile()" class="touch-btn w-11 h-11 rounded-full luxe-dark-card flex items-center justify-center text-sapphire-300 active:text-white hover:border-sapphire-400">
-        <i class="fa-solid fa-share-nodes text-base"></i>
-      </button>
+    <div class="flex items-center justify-between gap-2">
+      <span class="px-3 py-1 rounded-full bg-royal-500/10 border border-royal-500/20 text-royal-600 text-[11px] font-bold">
+        Electro El Nour
+      </span>
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="openQRModal()" class="touch-btn w-11 h-11 rounded-full blue-white-card flex items-center justify-center text-royal-600 active:bg-royal-50 hover:border-royal-400">
+          <i class="fa-solid fa-qrcode text-base"></i>
+        </button>
+        <button type="button" onclick="shareProfile()" class="touch-btn w-11 h-11 rounded-full blue-white-card flex items-center justify-center text-royal-600 active:bg-royal-50 hover:border-royal-400">
+          <i class="fa-solid fa-share-nodes text-base"></i>
+        </button>
+      </div>
     </div>
 
     <!-- PROFILE CARD -->
-    <div class="luxe-dark-card rounded-3xl p-6 text-center relative overflow-hidden">
-      <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-obsidian-950 via-sapphire-400 to-obsidian-950"></div>
+    <div class="blue-white-card rounded-3xl p-6 text-center relative overflow-hidden">
+      <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-royal-700 via-royal-400 to-royal-700"></div>
 
       <div class="relative w-24 h-24 mx-auto mb-4">
-        <div class="absolute -inset-1.5 rounded-full bg-gradient-to-tr from-sapphire-700 via-sapphire-400 to-white opacity-80 blur-xs"></div>
-        <img id="profileAvatar" src="" alt="Logo" class="relative w-full h-full object-cover rounded-full border-2 border-sapphire-400 bg-obsidian-900 shadow-lg">
-        <span class="absolute bottom-0 right-0 blue-luxe-btn text-white w-6 h-6 rounded-full flex items-center justify-center text-[10px] border-2 border-obsidian-900 shadow-xs">
-          <i class="fa-solid fa-car-side text-[9px]"></i>
+        <div class="absolute -inset-1.5 rounded-full bg-gradient-to-tr from-royal-600 via-royal-400 to-sky-300 opacity-75 blur-xs"></div>
+        <img id="profileAvatar" src="" alt="إلكترو النور" class="relative w-full h-full object-cover rounded-full border-2 border-white bg-royal-50 shadow-md">
+        <span class="absolute bottom-0 right-0 royal-btn text-white w-6 h-6 rounded-full flex items-center justify-center text-[10px] border-2 border-white shadow-xs">
+          <i class="fa-solid fa-mobile-screen-button text-[10px]"></i>
         </span>
       </div>
 
-      <h1 id="profileName" class="text-2xl sm:text-3xl font-bold tracking-tight mb-1 font-classic blue-text-gradient"></h1>
-      <p id="profileTitle" class="text-xs uppercase tracking-widest font-semibold text-sapphire-400 mb-3"></p>
+      <h1 id="profileName" class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-1 royal-text-gradient"></h1>
+      <p id="profileTitle" class="text-xs font-bold text-royal-500 mb-3"></p>
 
-      <p id="profileBio" class="text-white/90 text-xs font-medium leading-relaxed mb-4 max-w-xs mx-auto bg-sapphire-900/25 border border-sapphire-400/20 rounded-xl py-2.5 px-3.5"></p>
+      <!-- Services Tags -->
+      <div id="profileBio" class="text-slate-700 text-xs font-semibold leading-relaxed mb-4 max-w-xs mx-auto bg-royal-50/90 border border-royal-200/80 rounded-2xl py-3 px-3.5 space-y-1 text-right">
+      </div>
 
       <!-- Location Badge -->
       <div>
-        <a id="profileLocationLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sapphire-500/15 border border-sapphire-400/40 text-white text-xs font-medium active:bg-sapphire-500/25 transition-colors">
-          <i class="fa-solid fa-location-dot text-sapphire-400 text-xs"></i>
+        <a id="profileLocationLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-royal-500/10 border border-royal-500/25 text-royal-700 text-xs font-bold active:bg-royal-500/20 transition-colors">
+          <i class="fa-solid fa-location-dot text-royal-500 text-xs"></i>
           <span id="profileLocation"></span>
         </a>
       </div>
     </div>
 
-    <!-- QUICK CONTACT -->
-    <div class="grid grid-cols-2 gap-2.5">
-      <a id="btnCall" href="#" class="touch-btn luxe-dark-card rounded-2xl p-3.5 flex flex-col items-center justify-center text-center gap-1.5 text-white active:bg-obsidian-700 hover:border-sapphire-400">
-        <div class="w-9 h-9 rounded-full bg-sapphire-500/15 border border-sapphire-400/40 text-sapphire-300 flex items-center justify-center text-sm"><i class="fa-solid fa-phone"></i></div>
-        <span class="text-xs font-bold text-white">Appeler</span>
-        <span id="displayPhone" class="text-[11px] text-sapphire-200/80 font-medium" dir="ltr"></span>
-      </a>
-      <a id="btnWhatsapp" href="#" target="_blank" rel="noopener noreferrer" class="touch-btn luxe-dark-card rounded-2xl p-3.5 flex flex-col items-center justify-center text-center gap-1.5 text-white active:bg-obsidian-700 hover:border-sapphire-400">
-        <div class="w-9 h-9 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-400 flex items-center justify-center text-base"><i class="fa-brands fa-whatsapp"></i></div>
-        <span class="text-xs font-bold text-white">Réserver WhatsApp</span>
-        <span id="displayWhatsapp" class="text-[11px] text-sapphire-200/80 font-medium" dir="ltr"></span>
-      </a>
+    <!-- QUICK CONTACT: PHONE 1 & PHONE 2 (CALL + WHATSAPP) -->
+    <div class="flex flex-col gap-2.5">
+      <div class="flex items-center gap-2 px-1">
+        <i class="fa-solid fa-headset text-xs text-royal-500"></i>
+        <h2 class="text-[11px] font-bold text-slate-500">الاتصال المباشر والواتساب</h2>
+      </div>
+
+      <!-- Number 1 -->
+      <div class="blue-white-card rounded-2xl p-3 flex items-center justify-between gap-2">
+        <div class="text-right">
+          <span class="block text-[11px] font-bold text-slate-400">الرقم الأول (اتصال + واتساب)</span>
+          <span id="displayPhone1" class="block text-sm font-extrabold text-royal-700 font-latin" dir="ltr"></span>
+        </div>
+        <div class="flex items-center gap-2">
+          <a id="btnCall1" href="#" class="touch-btn px-3.5 rounded-xl bg-royal-50 border border-royal-200 text-royal-600 flex items-center justify-center gap-1.5 text-xs font-bold active:bg-royal-100">
+            <i class="fa-solid fa-phone"></i><span>اتصال</span>
+          </a>
+          <a id="btnWhatsapp1" href="#" target="_blank" rel="noopener noreferrer" class="touch-btn px-3.5 rounded-xl bg-emerald-500 text-white flex items-center justify-center gap-1.5 text-xs font-bold shadow-xs active:bg-emerald-600">
+            <i class="fa-brands fa-whatsapp text-sm"></i><span>واتساب</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Number 2 -->
+      <div class="blue-white-card rounded-2xl p-3 flex items-center justify-between gap-2">
+        <div class="text-right">
+          <span class="block text-[11px] font-bold text-slate-400">الرقم الثاني (اتصال + واتساب)</span>
+          <span id="displayPhone2" class="block text-sm font-extrabold text-royal-700 font-latin" dir="ltr"></span>
+        </div>
+        <div class="flex items-center gap-2">
+          <a id="btnCall2" href="#" class="touch-btn px-3.5 rounded-xl bg-royal-50 border border-royal-200 text-royal-600 flex items-center justify-center gap-1.5 text-xs font-bold active:bg-royal-100">
+            <i class="fa-solid fa-phone"></i><span>اتصال</span>
+          </a>
+          <a id="btnWhatsapp2" href="#" target="_blank" rel="noopener noreferrer" class="touch-btn px-3.5 rounded-xl bg-emerald-500 text-white flex items-center justify-center gap-1.5 text-xs font-bold shadow-xs active:bg-emerald-600">
+            <i class="fa-brands fa-whatsapp text-sm"></i><span>واتساب</span>
+          </a>
+        </div>
+      </div>
     </div>
 
     <!-- EMAIL DIRECT BUTTON -->
-    <a id="btnEmail" href="#" class="touch-btn luxe-dark-card rounded-2xl p-3.5 flex items-center justify-between group active:bg-obsidian-700 hover:border-sapphire-400">
+    <a id="btnEmail" href="#" class="touch-btn blue-white-card rounded-2xl p-3.5 flex items-center justify-between group active:bg-royal-50 hover:border-royal-400">
       <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-sapphire-500/15 border border-sapphire-400/40 text-sapphire-300 flex items-center justify-center text-base shadow-xs"><i class="fa-solid fa-envelope"></i></div>
-        <div class="text-left">
-          <span class="block text-xs font-bold text-white">Email Professionnel</span>
-          <span id="displayEmail" class="block text-[11px] text-white/70"></span>
+        <div class="w-10 h-10 rounded-xl bg-royal-500/10 border border-royal-500/20 text-royal-600 flex items-center justify-center text-base"><i class="fa-solid fa-envelope"></i></div>
+        <div class="text-right">
+          <span class="block text-xs font-bold text-slate-800">البريد الإلكتروني</span>
+          <span id="displayEmail" class="block text-[11px] text-slate-500 font-latin" dir="ltr"></span>
         </div>
       </div>
-      <i class="fa-solid fa-chevron-right text-xs text-sapphire-400"></i>
+      <i class="fa-solid fa-chevron-left text-xs text-royal-500"></i>
     </a>
 
     <!-- VCARD BUTTON -->
-    <button type="button" onclick="downloadVCard()" class="touch-btn w-full rounded-2xl blue-luxe-btn active:opacity-90 text-white font-bold text-xs sm:text-sm shadow-lg shadow-sapphire-500/25 border border-sapphire-400/50 flex items-center justify-center gap-2.5 px-4">
-      <i class="fa-solid fa-address-card text-sapphire-200 text-base"></i>
-      <span>Enregistrer le contact (.vcf)</span>
+    <button type="button" onclick="downloadVCard()" class="touch-btn w-full rounded-2xl royal-btn active:opacity-90 text-white font-bold text-xs sm:text-sm shadow-lg shadow-royal-500/25 flex items-center justify-center gap-2.5 px-4">
+      <i class="fa-solid fa-address-card text-white text-base"></i>
+      <span>حفظ جهة الاتصال في الهاتف (.vcf)</span>
     </button>
 
     <!-- MAP SECTION -->
-    <div class="luxe-dark-card p-3.5 rounded-2xl mt-1">
+    <div class="blue-white-card p-3.5 rounded-2xl mt-1">
       <div class="flex items-center justify-between px-1 mb-3">
         <div class="flex items-center gap-2">
-          <i class="fa-solid fa-map text-xs text-sapphire-400"></i>
-          <h2 class="text-[11px] font-bold uppercase tracking-wider text-white/70">Localisation</h2>
+          <i class="fa-solid fa-map-location-dot text-xs text-royal-500"></i>
+          <h2 class="text-[11px] font-bold text-slate-600">موقع المحل</h2>
         </div>
-        <span id="displayCityBadge" class="text-[10px] font-bold text-sapphire-300 bg-sapphire-500/15 border border-sapphire-400/30 px-2.5 py-0.5 rounded-full"></span>
+        <span class="text-[10px] font-bold text-royal-600 bg-royal-500/10 border border-royal-500/20 px-2.5 py-0.5 rounded-full">تطوان</span>
       </div>
-      <a id="btnMapCard" href="#" target="_blank" rel="noopener noreferrer" class="block rounded-xl overflow-hidden relative shadow-xs border border-sapphire-400/35 group bg-obsidian-900">
-        <iframe id="mapIframe" class="w-full h-32 pointer-events-none invert hue-rotate-180 contrast-90 opacity-85" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src=""></iframe>
-        <div class="absolute inset-0 bg-obsidian-950/25 group-active:bg-obsidian-950/40 transition-colors flex items-center justify-center">
-          <span class="bg-obsidian-900/95 backdrop-blur-sm text-sapphire-300 border border-sapphire-400/60 text-[11px] font-bold px-3.5 py-1.5 rounded-full shadow-lg flex items-center gap-1.5">
-            <i class="fa-solid fa-location-arrow text-sapphire-400"></i> Itinéraire Maps
+      <a id="btnMapCard" href="#" target="_blank" rel="noopener noreferrer" class="block rounded-xl overflow-hidden relative shadow-xs border border-royal-200 group bg-royal-50">
+        <iframe id="mapIframe" class="w-full h-32 pointer-events-none opacity-95" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src=""></iframe>
+        <div class="absolute inset-0 bg-royal-800/10 group-active:bg-royal-800/25 transition-colors flex items-center justify-center">
+          <span class="bg-white/95 backdrop-blur-sm text-royal-600 border border-royal-300 text-[11px] font-bold px-3.5 py-1.5 rounded-full shadow-md flex items-center gap-1.5">
+            <i class="fa-solid fa-location-arrow text-royal-500"></i> فتح في خرائط جوجل
           </span>
         </div>
       </a>
@@ -200,164 +224,138 @@
     <!-- SOCIAL LINKS -->
     <div id="socialSection" class="flex flex-col gap-2.5 mt-1">
       <div class="flex items-center gap-2 px-1">
-        <i class="fa-solid fa-link text-xs text-sapphire-400"></i>
-        <h2 class="text-[11px] font-bold uppercase tracking-wider text-white/70">Réseaux & Tarifs</h2>
+        <i class="fa-solid fa-share-nodes text-xs text-royal-500"></i>
+        <h2 class="text-[11px] font-bold text-slate-500">صفحاتنا على مواقع التواصل</h2>
       </div>
       <div class="flex flex-col gap-2.5">
-        <a id="btnInstagram" href="#" target="_blank" rel="noopener noreferrer" class="touch-btn luxe-dark-card rounded-2xl p-3.5 flex items-center justify-between group active:bg-obsidian-700 hover:border-sapphire-400">
+        <a id="btnInstagram" href="#" target="_blank" rel="noopener noreferrer" class="touch-btn blue-white-card rounded-2xl p-3.5 flex items-center justify-between group active:bg-royal-50 hover:border-royal-400">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 text-white flex items-center justify-center text-lg shadow-xs"><i class="fa-brands fa-instagram"></i></div>
-            <div class="text-left">
-              <span class="block text-xs font-bold text-white">Instagram</span>
-              <span class="block text-[11px] text-sapphire-300/85">@prestige.autospa</span>
+            <div class="text-right">
+              <span class="block text-xs font-bold text-slate-800">إنستغرام (Instagram)</span>
+              <span class="block text-[11px] text-royal-500 font-semibold">تابع جديد الهواتف والعروض</span>
             </div>
           </div>
-          <i class="fa-solid fa-chevron-right text-xs text-sapphire-400"></i>
+          <i class="fa-solid fa-chevron-left text-xs text-royal-500"></i>
         </a>
 
-        <a id="btnFacebook" href="#" target="_blank" rel="noopener noreferrer" class="touch-btn luxe-dark-card rounded-2xl p-3.5 flex items-center justify-between group active:bg-obsidian-700 hover:border-sapphire-400">
+        <a id="btnFacebook" href="#" target="_blank" rel="noopener noreferrer" class="touch-btn blue-white-card rounded-2xl p-3.5 flex items-center justify-between group active:bg-royal-50 hover:border-royal-400">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center text-lg shadow-xs"><i class="fa-brands fa-facebook-f"></i></div>
-            <div class="text-left">
-              <span class="block text-xs font-bold text-white">Facebook</span>
-              <span class="block text-[11px] text-sapphire-300/85">Prestige Auto Spa</span>
+            <div class="text-right">
+              <span class="block text-xs font-bold text-slate-800">فيسبوك (Facebook)</span>
+              <span class="block text-[11px] text-royal-500 font-semibold">صفحتنا الرسمية على فيسبوك</span>
             </div>
           </div>
-          <i class="fa-solid fa-chevron-right text-xs text-sapphire-400"></i>
-        </a>
-
-        <a id="btnTiktok" href="#" target="_blank" rel="noopener noreferrer" class="touch-btn luxe-dark-card rounded-2xl p-3.5 flex items-center justify-between group active:bg-obsidian-700 hover:border-sapphire-400">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-white text-obsidian-950 flex items-center justify-center text-lg shadow-xs"><i class="fa-brands fa-tiktok"></i></div>
-            <div class="text-left">
-              <span class="block text-xs font-bold text-white">TikTok</span>
-              <span class="block text-[11px] text-sapphire-300/85">Avant / Après Lavage</span>
-            </div>
-          </div>
-          <i class="fa-solid fa-chevron-right text-xs text-sapphire-400"></i>
-        </a>
-
-        <a id="btnWebsite" href="#" target="_blank" rel="noopener noreferrer" class="touch-btn luxe-dark-card rounded-2xl p-3.5 flex items-center justify-between group active:bg-obsidian-700 hover:border-sapphire-400">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-sapphire-500/15 text-sapphire-300 border border-sapphire-400/40 flex items-center justify-center text-lg shadow-xs"><i class="fa-solid fa-sparkles"></i></div>
-            <div class="text-left">
-              <span class="block text-xs font-bold text-white">Catalogue & Formules</span>
-              <span class="block text-[11px] text-white/70">Lavage • Lustrage • Céramique</span>
-            </div>
-          </div>
-          <i class="fa-solid fa-chevron-right text-xs text-sapphire-400"></i>
+          <i class="fa-solid fa-chevron-left text-xs text-royal-500"></i>
         </a>
       </div>
     </div>
   </main>
 
   <!-- FOOTER -->
-  <footer class="w-full text-center py-2.5 border-t border-sapphire-500/20 mt-auto">
+  <footer class="w-full text-center py-2.5 border-t border-royal-200/70 mt-auto">
     <div class="flex items-center justify-center gap-2">
-      <p class="text-[11px] text-white/50 font-medium tracking-wide">Powered by <span class="text-sapphire-400 font-semibold">Vexil Agency</span></p>
-      <button type="button" onclick="openPinModal()" class="text-sapphire-400/50 active:text-sapphire-300 p-1.5 rounded-full"><i class="fa-solid fa-lock text-xs"></i></button>
+      <p class="text-[11px] text-slate-500 font-medium tracking-wide font-latin">Powered by <span class="text-royal-600 font-bold">Vexil Agency</span></p>
+      <button type="button" onclick="openPinModal()" class="text-royal-400/60 active:text-royal-600 p-1.5 rounded-full"><i class="fa-solid fa-lock text-xs"></i></button>
     </div>
   </footer>
 
   <!-- PIN MODAL -->
-  <div id="pinModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="luxe-dark-card w-full max-w-xs rounded-3xl p-6 relative text-center shadow-2xl">
-      <button type="button" onclick="closePinModal()" class="absolute top-4 right-4 text-white/50 p-1"><i class="fa-solid fa-xmark text-base"></i></button>
-      <div class="w-11 h-11 bg-sapphire-500/15 border border-sapphire-400/40 text-sapphire-300 rounded-full flex items-center justify-center mx-auto mb-3"><i class="fa-solid fa-shield-halved text-lg"></i></div>
-      <h3 class="text-base font-bold text-white mb-1 font-classic">Code de Sécurité</h3>
-      <p class="text-xs text-white/60 mb-4">Entrez le code PIN (Par défaut: 1234)</p>
-      <input type="password" id="pinInput" maxlength="6" inputmode="numeric" placeholder="••••" class="w-full text-center tracking-[0.5em] text-xl font-bold bg-obsidian-950 border border-sapphire-500/50 rounded-xl py-2.5 mb-3 text-sapphire-300 focus:outline-none focus:border-sapphire-400">
-      <p id="pinErrorMsg" class="hidden text-xs text-rose-400 mb-3 font-semibold"></p>
-      <button type="button" onclick="verifyPin()" class="touch-btn w-full blue-luxe-btn active:opacity-90 text-white font-bold text-xs rounded-xl border border-sapphire-400/40">Valider</button>
+  <div id="pinModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="blue-white-card w-full max-w-xs rounded-3xl p-6 relative text-center shadow-2xl">
+      <button type="button" onclick="closePinModal()" class="absolute top-4 left-4 text-slate-400 p-1"><i class="fa-solid fa-xmark text-base"></i></button>
+      <div class="w-11 h-11 bg-royal-500/10 border border-royal-500/25 text-royal-600 rounded-full flex items-center justify-center mx-auto mb-3"><i class="fa-solid fa-shield-halved text-lg"></i></div>
+      <h3 class="text-base font-bold text-slate-800 mb-1">رمز الحماية</h3>
+      <p class="text-xs text-slate-500 mb-4">أدخل رمز PIN للتعديل (الافتراضي: 1234)</p>
+      <input type="password" id="pinInput" maxlength="6" inputmode="numeric" placeholder="••••" class="w-full text-center tracking-[0.5em] text-xl font-bold bg-royal-50 border border-royal-300 rounded-xl py-2.5 mb-3 text-royal-700 focus:outline-none focus:border-royal-500">
+      <p id="pinErrorMsg" class="hidden text-xs text-rose-500 mb-3 font-semibold"></p>
+      <button type="button" onclick="verifyPin()" class="touch-btn w-full royal-btn active:opacity-90 text-white font-bold text-xs rounded-xl">تأكيد</button>
     </div>
   </div>
 
   <!-- EDITOR MODAL -->
-  <div id="editorModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div class="luxe-dark-card w-full max-w-md h-[90vh] sm:h-auto sm:max-h-[85vh] rounded-t-3xl sm:rounded-3xl p-5 flex flex-col relative overflow-hidden shadow-2xl">
-      <div class="flex items-center justify-between pb-3 border-b border-sapphire-500/25">
+  <div id="editorModal" class="hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="blue-white-card w-full max-w-md h-[90vh] sm:h-auto sm:max-h-[85vh] rounded-t-3xl sm:rounded-3xl p-5 flex flex-col relative overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between pb-3 border-b border-royal-200">
         <div class="flex items-center gap-2">
-          <div class="w-7 h-7 rounded-lg bg-sapphire-500/15 text-sapphire-300 flex items-center justify-center text-xs"><i class="fa-solid fa-sliders"></i></div>
-          <h3 class="text-base font-bold text-white font-classic">Modifier la Carte</h3>
+          <div class="w-7 h-7 rounded-lg bg-royal-500/10 text-royal-600 flex items-center justify-center text-xs"><i class="fa-solid fa-sliders"></i></div>
+          <h3 class="text-base font-bold text-slate-800">تعديل بيانات البطاقة</h3>
         </div>
-        <button type="button" onclick="closeEditorModal()" class="text-white/50 p-1"><i class="fa-solid fa-xmark text-lg"></i></button>
+        <button type="button" onclick="closeEditorModal()" class="text-slate-400 p-1"><i class="fa-solid fa-xmark text-lg"></i></button>
       </div>
 
-      <div class="flex-1 overflow-y-auto py-4 space-y-4 pr-1">
-        <div class="bg-obsidian-950/70 p-3.5 rounded-2xl border border-sapphire-500/20 space-y-3">
-          <h4 class="text-[11px] font-bold text-sapphire-400 uppercase tracking-wide">Profil</h4>
-          <div><label class="block text-xs text-white/70 mb-1">Nom de la Station</label><input type="text" id="editName" class="w-full bg-obsidian-900 border border-sapphire-500/30 rounded-xl px-3 py-2 text-xs text-white focus:border-sapphire-400 outline-none"></div>
-          <div><label class="block text-xs text-white/70 mb-1">Spécialité / Sous-titre</label><input type="text" id="editTitle" class="w-full bg-obsidian-900 border border-sapphire-500/30 rounded-xl px-3 py-2 text-xs text-white focus:border-sapphire-400 outline-none"></div>
-          <div><label class="block text-xs text-white/70 mb-1">URL Photo / Logo</label><input type="text" id="editAvatar" class="w-full bg-obsidian-900 border border-sapphire-500/30 rounded-xl px-3 py-2 text-xs text-white focus:border-sapphire-400 outline-none" dir="ltr"></div>
-          <div><label class="block text-xs text-white/70 mb-1">Description</label><textarea id="editBio" rows="2" class="w-full bg-obsidian-900 border border-sapphire-500/30 rounded-xl px-3 py-2 text-xs text-white focus:border-sapphire-400 outline-none resize-none"></textarea></div>
-          <div><label class="block text-xs text-white/70 mb-1">Adresse / Ville</label><input type="text" id="editLocation" class="w-full bg-obsidian-900 border border-sapphire-500/30 rounded-xl px-3 py-2 text-xs text-white focus:border-sapphire-400 outline-none"></div>
+      <div class="flex-1 overflow-y-auto py-4 space-y-4 pl-1">
+        <div class="bg-royal-50/60 p-3.5 rounded-2xl border border-royal-200/80 space-y-3">
+          <h4 class="text-[11px] font-bold text-royal-600">معلومات المحل</h4>
+          <div><label class="block text-xs text-slate-600 mb-1">اسم المحل</label><input type="text" id="editName" class="w-full bg-white border border-royal-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:border-royal-500 outline-none"></div>
+          <div><label class="block text-xs text-slate-600 mb-1">العنوان الفرعي</label><input type="text" id="editTitle" class="w-full bg-white border border-royal-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:border-royal-500 outline-none"></div>
+          <div><label class="block text-xs text-slate-600 mb-1">رابط الصورة</label><input type="text" id="editAvatar" class="w-full bg-white border border-royal-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:border-royal-500 outline-none" dir="ltr"></div>
+          <div><label class="block text-xs text-slate-600 mb-1">الخدمات (سطر لكل خدمة)</label><textarea id="editBio" rows="4" class="w-full bg-white border border-royal-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:border-royal-500 outline-none resize-none"></textarea></div>
+          <div><label class="block text-xs text-slate-600 mb-1">العنوان</label><input type="text" id="editLocation" class="w-full bg-white border border-royal-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:border-royal-500 outline-none"></div>
         </div>
 
-        <div class="bg-obsidian-950/70 p-3.5 rounded-2xl border border-sapphire-500/20 space-y-3">
-          <h4 class="text-[11px] font-bold text-sapphire-400 uppercase tracking-wide">Coordonnées</h4>
-          <div><label class="block text-xs text-white/70 mb-1">Téléphone (+212...)</label><input type="text" id="editPhone" class="w-full bg-obsidian-900 border border-sapphire-500/30 rounded-xl px-3 py-2 text-xs text-white focus:border-sapphire-400 outline-none" dir="ltr"></div>
-          <div><label class="block text-xs text-white/70 mb-1">WhatsApp (212...)</label><input type="text" id="editWhatsapp" class="w-full bg-obsidian-900 border border-sapphire-500/30 rounded-xl px-3 py-2 text-xs text-white focus:border-sapphire-400 outline-none" dir="ltr"></div>
-          <div><label class="block text-xs text-white/70 mb-1">Email (Optionnel)</label><input type="email" id="editEmail" class="w-full bg-obsidian-900 border border-sapphire-500/30 rounded-xl px-3 py-2 text-xs text-white focus:border-sapphire-400 outline-none" dir="ltr"></div>
+        <div class="bg-royal-50/60 p-3.5 rounded-2xl border border-royal-200/80 space-y-3">
+          <h4 class="text-[11px] font-bold text-royal-600">أرقام الهاتف والبريد</h4>
+          <div><label class="block text-xs text-slate-600 mb-1">الرقم الأول (+212...)</label><input type="text" id="editPhone1" class="w-full bg-white border border-royal-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:border-royal-500 outline-none" dir="ltr"></div>
+          <div><label class="block text-xs text-slate-600 mb-1">الرقم الثاني (+212...)</label><input type="text" id="editPhone2" class="w-full bg-white border border-royal-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:border-royal-500 outline-none" dir="ltr"></div>
+          <div><label class="block text-xs text-slate-600 mb-1">البريد الإلكتروني</label><input type="email" id="editEmail" class="w-full bg-white border border-royal-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:border-royal-500 outline-none" dir="ltr"></div>
         </div>
 
-        <div class="bg-obsidian-950/70 p-3.5 rounded-2xl border border-sapphire-500/20 space-y-3">
-          <h4 class="text-[11px] font-bold text-sapphire-400 uppercase tracking-wide">Réseaux Sociaux (Laisser vide pour masquer)</h4>
-          <div><label class="block text-xs text-white/70 mb-1">Lien Instagram</label><input type="text" id="editInstagram" class="w-full bg-obsidian-900 border border-sapphire-500/30 rounded-xl px-3 py-2 text-xs text-white focus:border-sapphire-400 outline-none" dir="ltr"></div>
-          <div><label class="block text-xs text-white/70 mb-1">Lien Facebook</label><input type="text" id="editFacebook" class="w-full bg-obsidian-900 border border-sapphire-500/30 rounded-xl px-3 py-2 text-xs text-white focus:border-sapphire-400 outline-none" dir="ltr"></div>
-          <div><label class="block text-xs text-white/70 mb-1">Lien TikTok</label><input type="text" id="editTiktok" class="w-full bg-obsidian-900 border border-sapphire-500/30 rounded-xl px-3 py-2 text-xs text-white focus:border-sapphire-400 outline-none" dir="ltr"></div>
-          <div><label class="block text-xs text-white/70 mb-1">Lien Catalogue / Site</label><input type="text" id="editWebsite" class="w-full bg-obsidian-900 border border-sapphire-500/30 rounded-xl px-3 py-2 text-xs text-white focus:border-sapphire-400 outline-none" dir="ltr"></div>
+        <div class="bg-royal-50/60 p-3.5 rounded-2xl border border-royal-200/80 space-y-3">
+          <h4 class="text-[11px] font-bold text-royal-600">مواقع التواصل</h4>
+          <div><label class="block text-xs text-slate-600 mb-1">رابط إنستغرام</label><input type="text" id="editInstagram" class="w-full bg-white border border-royal-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:border-royal-500 outline-none" dir="ltr"></div>
+          <div><label class="block text-xs text-slate-600 mb-1">رابط فيسبوك</label><input type="text" id="editFacebook" class="w-full bg-white border border-royal-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:border-royal-500 outline-none" dir="ltr"></div>
         </div>
       </div>
 
-      <div class="pt-3 border-t border-sapphire-500/25 flex items-center justify-between gap-2">
-        <button type="button" onclick="resetToDefaults()" class="text-xs text-rose-400 font-medium px-2 py-2">Réinitialiser</button>
+      <div class="pt-3 border-t border-royal-200 flex items-center justify-between gap-2">
+        <button type="button" onclick="resetToDefaults()" class="text-xs text-rose-500 font-bold px-2 py-2">إعادة ضبط</button>
         <div class="flex items-center gap-2">
-          <button type="button" onclick="closeEditorModal()" class="text-xs text-white/60 px-3 py-2">Annuler</button>
-          <button type="button" onclick="saveProfileData()" class="blue-luxe-btn active:opacity-90 text-white font-bold text-xs px-4 py-2.5 rounded-xl border border-sapphire-400/40">Enregistrer</button>
+          <button type="button" onclick="closeEditorModal()" class="text-xs text-slate-500 px-3 py-2">إلغاء</button>
+          <button type="button" onclick="saveProfileData()" class="royal-btn active:opacity-90 text-white font-bold text-xs px-4 py-2.5 rounded-xl">حفظ التغييرات</button>
         </div>
       </div>
     </div>
   </div>
 
   <!-- QR MODAL -->
-  <div id="qrModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="luxe-dark-card w-full max-w-xs rounded-3xl p-6 relative text-center shadow-2xl">
-      <button type="button" onclick="closeQRModal()" class="absolute top-4 right-4 text-white/50 p-1"><i class="fa-solid fa-xmark text-base"></i></button>
-      <h3 class="text-base font-bold text-white mb-1 font-classic">Code QR</h3>
-      <p class="text-xs text-white/60 mb-4">Scannez pour ouvrir la carte</p>
-      <div class="bg-white p-3 rounded-2xl inline-block shadow-sm mb-4 border-2 border-sapphire-400"><div id="qrcodeCanvas"></div></div>
-      <button type="button" onclick="closeQRModal()" class="touch-btn w-full blue-luxe-btn active:opacity-90 text-white font-bold text-xs rounded-xl border border-sapphire-400/40">Fermer</button>
+  <div id="qrModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="blue-white-card w-full max-w-xs rounded-3xl p-6 relative text-center shadow-2xl">
+      <button type="button" onclick="closeQRModal()" class="absolute top-4 left-4 text-slate-400 p-1"><i class="fa-solid fa-xmark text-base"></i></button>
+      <h3 class="text-base font-bold text-slate-800 mb-1">رمز QR</h3>
+      <p class="text-xs text-slate-500 mb-4">امسح الرمز لفتح البطاقة الرقمية</p>
+      <div class="bg-white p-3 rounded-2xl inline-block shadow-sm mb-4 border-2 border-royal-500"><div id="qrcodeCanvas"></div></div>
+      <button type="button" onclick="closeQRModal()" class="touch-btn w-full royal-btn active:opacity-90 text-white font-bold text-xs rounded-xl">إغلاق</button>
     </div>
   </div>
 
   <!-- TOAST -->
   <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none w-auto max-w-[90%]">
-    <div class="bg-obsidian-900/95 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-2xl flex items-center gap-2 border border-sapphire-400/50">
-      <i class="fa-solid fa-circle-check text-sapphire-400 text-sm"></i>
-      <span id="toastMessage">Enregistré</span>
+    <div class="bg-royal-800 text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-xl flex items-center gap-2">
+      <i class="fa-solid fa-circle-check text-sky-300 text-sm"></i>
+      <span id="toastMessage">تم الحفظ</span>
     </div>
   </div>
 
-  <!-- CONFIGURATION CLIENT (معلومات وهمية لمغسلة سيارات فاخرة) -->
+  <!-- CONFIGURATION CLIENT (إلكترو النور) -->
   <script>
     const CLIENT_CONFIG = {
       pin: "1234",
-      name: "Prestige Auto Spa",
-      title: "Lavage Premium • Detailing & Traitement Céramique",
-      bio: "Soin esthétique automobile haute précision : lavage vapeur, nettoyage intérieur cuir, polissage et protection céramique à Tétouan.",
-      location: "Avenue des FAR, Tétouan",
-      mapQuery: "Avenue des FAR Tetouan",
-      avatar: "https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=400&q=80",
-      phone: "+212661489210",
-      whatsapp: "212661489210",
-      email: "contact@prestige-autospa.ma",
-      instagram: "https://instagram.com",
-      facebook: "https://facebook.com",
-      tiktok: "https://tiktok.com",
-      website: "https://wa.me/c/212661489210"
+      name: "إلكترو النور",
+      title: "Electro El Nour • الهواتف والخدمات الإدارية",
+      bio: "• بيع جميع أنواع الهواتف ولوازمها\n• إصلاح الهواتف النقالة\n• وكالة كتابة جميع أنواع العقود\n• أخذ مواعيد التأشيرة",
+      location: "شارع محمد داود السكنى والتعمير (مسجد بدر) تطوان",
+      mapQuery: "Mosquee Badr Avenue Mohamed Daoud Tetouan",
+      avatar: "https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=400&q=80",
+      phone1: "+212661978607",
+      phone2: "+212613410725",
+      email: "wkalat.anour@gmail.com",
+      instagram: "https://www.instagram.com/bdlslmflwn?avpt=MWg1OHdzdHdwcm9t",
+      facebook: "https://www.facebook.com/share/1Ci5vv5jfv/"
     };
 
-    const STORAGE_KEY = 'nfc_card_' + window.location.pathname.replace(/[^a-zA-Z0-9]/g, '_');
+    const STORAGE_KEY = 'nfc_card_electro_elnour_' + window.location.pathname.replace(/[^a-zA-Z0-9]/g, '_');
     let appData = { ...CLIENT_CONFIG };
     let isEditMode = false;
 
@@ -387,35 +385,46 @@
     }
 
     function renderUI() {
-      document.title = `${appData.name} | Carte Digitale NFC`;
+      document.title = `${appData.name} | البطاقة الرقمية NFC`;
       document.getElementById('profileName').innerText = appData.name;
       document.getElementById('profileTitle').innerText = appData.title;
-      document.getElementById('profileBio').innerText = appData.bio;
+
+      // Render multi-line services cleanly
+      const bioContainer = document.getElementById('profileBio');
+      bioContainer.innerHTML = appData.bio
+        .split('\n')
+        .filter(line => line.trim() !== '')
+        .map(line => `<div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-royal-500 text-[10px] shrink-0"></i><span>${line.replace(/^[•\-]\s*/, '')}</span></div>`)
+        .join('');
 
       document.getElementById('profileLocation').innerText = appData.location;
-      document.getElementById('displayCityBadge').innerText = appData.location.split(',').pop().trim();
       const mapSearch = encodeURIComponent(appData.mapQuery || appData.location);
       document.getElementById('profileLocationLink').href = `https://maps.google.com/?q=${mapSearch}`;
       document.getElementById('btnMapCard').href = `https://maps.google.com/?q=${mapSearch}`;
-      document.getElementById('mapIframe').src = `https://maps.google.com/maps?q=${mapSearch}&t=&z=14&ie=UTF8&iwloc=&output=embed`;
+      document.getElementById('mapIframe').src = `https://maps.google.com/maps?q=${mapSearch}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
 
       document.getElementById('profileAvatar').src = appData.avatar;
-      document.getElementById('btnCall').href = `tel:${appData.phone}`;
-      document.getElementById('displayPhone').innerText = formatDisplayPhone(appData.phone);
 
-      const waClean = appData.whatsapp.replace(/[^0-9]/g, '');
-      document.getElementById('btnWhatsapp').href = `https://wa.me/${waClean}`;
-      document.getElementById('displayWhatsapp').innerText = formatDisplayPhone(waClean);
+      // Phone 1 + WhatsApp 1
+      const wa1 = appData.phone1.replace(/[^0-9]/g, '');
+      document.getElementById('btnCall1').href = `tel:${appData.phone1}`;
+      document.getElementById('btnWhatsapp1').href = `https://wa.me/${wa1}`;
+      document.getElementById('displayPhone1').innerText = formatDisplayPhone(appData.phone1);
 
+      // Phone 2 + WhatsApp 2
+      const wa2 = appData.phone2.replace(/[^0-9]/g, '');
+      document.getElementById('btnCall2').href = `tel:${appData.phone2}`;
+      document.getElementById('btnWhatsapp2').href = `https://wa.me/${wa2}`;
+      document.getElementById('displayPhone2').innerText = formatDisplayPhone(appData.phone2);
+
+      // Email & Socials
       toggleLinkButton('btnEmail', appData.email, `mailto:${appData.email}`, () => {
         document.getElementById('displayEmail').innerText = appData.email;
       });
       toggleLinkButton('btnInstagram', appData.instagram, appData.instagram);
       toggleLinkButton('btnFacebook', appData.facebook, appData.facebook);
-      toggleLinkButton('btnTiktok', appData.tiktok, appData.tiktok);
-      toggleLinkButton('btnWebsite', appData.website, appData.website);
 
-      const hasAnySocial = [appData.instagram, appData.facebook, appData.tiktok, appData.website].some(v => v && v.trim() !== '');
+      const hasAnySocial = [appData.instagram, appData.facebook].some(v => v && v.trim() !== '');
       document.getElementById('socialSection').style.display = hasAnySocial ? 'flex' : 'none';
 
       const adminToolbar = document.getElementById('adminToolbar');
@@ -444,12 +453,12 @@
     function verifyPin() {
       const input = document.getElementById('pinInput').value.trim();
       if (input === (appData.pin || "1234")) {
-        closePinModal(); isEditMode = true; renderUI(); openEditorModal(); showToast("Mode Édition Actif");
+        closePinModal(); isEditMode = true; renderUI(); openEditorModal(); showToast("تم تفعيل وضع التعديل");
       } else {
-        const err = document.getElementById('pinErrorMsg'); err.innerText = "Code PIN incorrect!"; err.classList.remove('hidden');
+        const err = document.getElementById('pinErrorMsg'); err.innerText = "رمز PIN غير صحيح!"; err.classList.remove('hidden');
       }
     }
-    function exitEditMode() { isEditMode = false; renderUI(); showToast("Mode Édition Désactivé"); }
+    function exitEditMode() { isEditMode = false; renderUI(); showToast("تم إغلاق وضع التعديل"); }
 
     function openEditorModal() {
       document.getElementById('editName').value = appData.name || '';
@@ -457,13 +466,11 @@
       document.getElementById('editBio').value = appData.bio || '';
       document.getElementById('editLocation').value = appData.location || '';
       document.getElementById('editAvatar').value = appData.avatar || '';
-      document.getElementById('editPhone').value = appData.phone || '';
-      document.getElementById('editWhatsapp').value = appData.whatsapp || '';
+      document.getElementById('editPhone1').value = appData.phone1 || '';
+      document.getElementById('editPhone2').value = appData.phone2 || '';
       document.getElementById('editEmail').value = appData.email || '';
       document.getElementById('editInstagram').value = appData.instagram || '';
       document.getElementById('editFacebook').value = appData.facebook || '';
-      document.getElementById('editTiktok').value = appData.tiktok || '';
-      document.getElementById('editWebsite').value = appData.website || '';
       document.getElementById('editorModal').classList.remove('hidden');
     }
     function closeEditorModal() { document.getElementById('editorModal').classList.add('hidden'); }
@@ -478,24 +485,22 @@
         appData.mapQuery = newLoc;
       }
       appData.avatar = document.getElementById('editAvatar').value.trim() || appData.avatar;
-      appData.phone = document.getElementById('editPhone').value.trim() || appData.phone;
-      appData.whatsapp = document.getElementById('editWhatsapp').value.trim() || appData.whatsapp;
+      appData.phone1 = document.getElementById('editPhone1').value.trim() || appData.phone1;
+      appData.phone2 = document.getElementById('editPhone2').value.trim() || appData.phone2;
       appData.email = document.getElementById('editEmail').value.trim();
       appData.instagram = document.getElementById('editInstagram').value.trim();
       appData.facebook = document.getElementById('editFacebook').value.trim();
-      appData.tiktok = document.getElementById('editTiktok').value.trim();
-      appData.website = document.getElementById('editWebsite').value.trim();
-      saveData(); closeEditorModal(); showToast("Modifications enregistrées !");
+      saveData(); closeEditorModal(); showToast("تم حفظ التغييرات !");
     }
 
     function resetToDefaults() {
       localStorage.removeItem(STORAGE_KEY);
       appData = { ...CLIENT_CONFIG };
-      saveData(); closeEditorModal(); showToast("Données réinitialisées");
+      saveData(); closeEditorModal(); showToast("تمت إعادة الضبط");
     }
 
     function downloadVCard() {
-      const cleanBio = (appData.bio || '').replace(/\r?\n/g, ' ');
+      const cleanBio = (appData.bio || '').replace(/\r?\n/g, ' | ');
       const vcardData = [
         'BEGIN:VCARD',
         'VERSION:3.0',
@@ -503,9 +508,9 @@
         `ORG:${appData.name}`,
         `TITLE:${appData.title}`,
         `NOTE:${cleanBio}`,
-        `TEL;TYPE=CELL,VOICE:${appData.phone}`,
+        `TEL;TYPE=CELL,VOICE:${appData.phone1}`,
+        appData.phone2 ? `TEL;TYPE=WORK,VOICE:${appData.phone2}` : null,
         appData.email ? `EMAIL;TYPE=INTERNET:${appData.email}` : null,
-        appData.website ? `URL:${appData.website}` : null,
         `ADR;TYPE=WORK:;;${appData.location};Tetouan;;;Maroc`,
         'END:VCARD'
       ].filter(Boolean).join('\n');
@@ -514,17 +519,17 @@
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
       link.href = url;
-      link.setAttribute('download', `${appData.name.replace(/\s+/g, '_')}_contact.vcf`);
+      link.setAttribute('download', `Electro_El_Nour.vcf`);
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
       URL.revokeObjectURL(url);
-      showToast("Contact téléchargé !");
+      showToast("تم تحميل جهة الاتصال !");
     }
 
     function shareProfile() {
       if (navigator.share) {
-        navigator.share({ title: appData.name, text: `${appData.name} - ${appData.bio}`, url: window.location.href }).catch(() => {});
+        navigator.share({ title: appData.name, text: `${appData.name} - ${appData.title}`, url: window.location.href }).catch(() => {});
       } else {
         const dummy = document.createElement('input');
         document.body.appendChild(dummy);
@@ -532,7 +537,7 @@
         dummy.select();
         document.execCommand('copy');
         document.body.removeChild(dummy);
-        showToast("Lien copié");
+        showToast("تم نسخ الرابط");
       }
     }
 
@@ -543,7 +548,7 @@
         text: window.location.href,
         width: 150,
         height: 150,
-        colorDark: "#080C14",
+        colorDark: "#1E3A8A",
         colorLight: "#ffffff",
         correctLevel: QRCode.CorrectLevel.H
       });
